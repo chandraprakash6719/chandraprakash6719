@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Chandra Prakash Yadav - Full Stack Developer Banner" />
+  <img src="https://raw.githubusercontent.com/chandraprakash6719/chandraprakash6719/main/banner.png" width="100%" alt="Developer Banner">
 </p>
 <div align="center">
 
