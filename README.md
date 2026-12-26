@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Chandra Prakash Yadav - Full Stack Developer Banner" />
+</p>
 <div align="center">
 
 # Hey, I'm Chandra Prakash Yadav 👋
